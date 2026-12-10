@@ -1,0 +1,36 @@
+{
+  "template": "innovation-arch-platform",
+  "section_title": "2. 技术创新点",
+  "institution": "RESEARCH LAB",
+  "slide_title": "创新点1：研发了“在线-离线”混合运行柔性数字孪生软件平台",
+  "summary_runs": [
+    { "text": "在软件平台设计方面，", "bold": true, "color": "B91C1C" },
+    { "text": "提出了多任务、多平台柔性架构与“在线-离线”混合运行数智底座，支持多数字体模型的", "bold": true, "color": "0F3A7D" },
+    { "text": "拖拽集成、层级封装、动态运行", "bold": true, "color": "B91C1C" },
+    { "text": "。", "bold": true, "color": "0F3A7D" }
+  ],
+  "left_panel": {
+    "badge": "总体架构",
+    "image_path": "",
+    "fallback_layers": [
+      "生态层：全生命周期需求迭代与领域生态协同",
+      "应用层：智能巡检 / 态势推演 / 自主调度应用",
+      "功能构件层：数字建模 · 虚实交互 · 物理采集 · 异常处理",
+      "基础构件层：模型库 · 算法库 · 通信总线 · 时空同步",
+      "数智底座层：多线程并行协同 · 分布式计算 · 动态数据管理"
+    ]
+  },
+  "right_panel": {
+    "badge": "图形化操作平台",
+    "platform_title": "科研数字孪生集成基础平台",
+    "top_nodes": ["数字体构建", "孪生推演引擎", "物理体信息引擎"],
+    "bottom_nodes": ["模型库管理", "共性算法库", "数据资产管理"],
+    "image_path": "assets/images/drone-quadcopter-3d.png"
+  },
+  "conclusion_runs": [
+    { "text": "实现", "bold": true, "color": "0F3A7D" },
+    { "text": "多粒度数字体模型构建、多层级系统设计与模型迭代学习", "bold": true, "color": "B91C1C" },
+    { "text": "，解决复杂系统解耦设计难题。", "bold": true, "color": "0F3A7D" }
+  ],
+  "footer_motto": "求实创新 · 追求卓越"
+}

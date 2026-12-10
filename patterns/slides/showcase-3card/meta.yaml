@@ -1,0 +1,10 @@
+id: showcase-3card
+category: slides
+title: 报奖/汇报 PPT — 三列实物/系统/数据集展示页
+topology: 3card-showcase
+style: award-report-redblue
+canvas: { width_in: 13.333, height_in: 7.5 }
+best_for:
+  - 展示“硬件装置 + 管理系统软件 + 多模态数据集/实验结果”三件套成果
+  - 视觉冲击力强，适合答辩与结题验收
+renderer: scripts/build_pptx.py

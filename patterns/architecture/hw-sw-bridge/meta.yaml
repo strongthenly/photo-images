@@ -1,0 +1,15 @@
+id: hw-sw-bridge
+category: architecture
+title: 软硬件双域虚实交互桥接架构图
+topology: 2col-bridge
+style: award-report-redblue
+canvas: { width: 1600, height: 820 }
+best_for:
+  - 数字孪生/空天地一体/船岸协同/端边云软硬件双域架构图
+  - 左侧硬件感知执行 + 中央标准交互协议桥 + 右侧双软件平台
+  - 论文与汇报中的“总体技术体系”核心配图
+slots:
+  - left_system: 左侧三层硬件系统（终端硬件 / 通信网络 / 控制中心）
+  - center_bridge: 中间虚实双向交互标准与调度桥接
+  - right_top_system: 右上建模与仿真软件系统
+  - right_bottom_system: 右下操控与闭环执行软件系统

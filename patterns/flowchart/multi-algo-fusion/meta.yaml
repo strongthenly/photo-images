@@ -1,0 +1,15 @@
+id: multi-algo-fusion
+category: flowchart
+title: 多阶段检测—并行多算法融合—质量评估算法流程图
+topology: multi-branch-fusion
+style: engineering-slate-blue
+canvas: { width: 1600, height: 860 }
+best_for:
+  - 目标检测 + 版式分割 + 多算法并行融合识别 + 后处理与人工复检闭环
+  - 工业视觉/OCR/缺陷识别工程算法总体流程图
+  - 含红色异常告警分支与质量评估回路
+slots:
+  - stage1: 阶段1 目标定位与风格分类路由
+  - stage2: 阶段2 分块/分行与去歧义后处理
+  - stage3: 阶段3 多算法并行推理与对比寻优融合
+  - stage4: 阶段4 信息还原、质量评估与异常复检报表

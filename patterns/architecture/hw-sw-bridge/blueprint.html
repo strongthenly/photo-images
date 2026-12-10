@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<title>软硬件双域桥接架构图模板</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1600px; height: 820px; background: #FFFFFF; padding: 28px;
+    font-family: "Microsoft YaHei", "Segoe UI", sans-serif; color: #1E293B; overflow: hidden;
+  }
+  .grid {
+    width: 100%; height: 100%;
+    display: grid; grid-template-columns: 1.05fr 150px 1.05fr; gap: 12px; align-items: stretch;
+  }
+  .sys-box {
+    border: 2px solid #5B8EC9; border-radius: 6px; display: flex; flex-direction: column;
+    overflow: hidden; background: #FFFFFF;
+  }
+  .sys-head {
+    background: #1565C0; color: #FFF; font-size: 20px; font-weight: 800;
+    text-align: center; padding: 12px; letter-spacing: 1px;
+  }
+  .sys-body {
+    flex: 1; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+    background: #F8FAFC;
+  }
+  .sub-panel {
+    background: #FFFFFF; border: 1.5px solid #93B5DC; border-radius: 6px; padding: 14px 16px;
+  }
+  .sub-title {
+    font-size: 16px; font-weight: 800; color: #0F3A7D; text-align: center;
+    padding-bottom: 8px; border-bottom: 1px dashed #CBD5E1; margin-bottom: 10px;
+  }
+  .kv-line { font-size: 14px; line-height: 1.8; color: #334155; }
+  .kv-line strong { color: #0F3A7D; }
+  .bi-row {
+    display: flex; justify-content: space-around; font-size: 14px; font-weight: 800;
+  }
+  .down { color: #1565C0; }
+  .up { color: #B91C1C; }
+  .bridge-col {
+    display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 28px;
+  }
+  .bridge-badge {
+    width: 100%; background: #EEF5FC; border: 2px solid #1565C0; border-radius: 10px;
+    padding: 20px 10px; text-align: center; font-size: 17px; font-weight: 800;
+    color: #0F3A7D; line-height: 1.7; box-shadow: 0 4px 12px rgba(21,101,192,0.1);
+  }
+  .arrow-pair { width: 100%; display: flex; flex-direction: column; gap: 10px; align-items: center; }
+  .right-stack { display: flex; flex-direction: column; gap: 16px; }
+  .right-stack .sys-box { flex: 1; }
+  .flow-strip {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  }
+  .flow-chip {
+    flex: 1; background: #EFF6FF; border: 1.5px solid #60A5FA; border-radius: 5px;
+    padding: 10px 8px; text-align: center; font-size: 14px; font-weight: 700; color: #1E3A8A;
+  }
+  .two-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .mini-card {
+    background: #FFF; border: 1.3px solid #CBD5E1; border-radius: 6px; padding: 12px;
+    text-align: center;
+  }
+  .mini-card h4 { font-size: 15px; color: #0F3A7D; margin-bottom: 6px; }
+  .mini-card p { font-size: 13px; color: #475569; }
+</style>
+</head>
+<body>
+<div class="grid">
+  <!-- Left Hardware System -->
+  <div class="sys-box">
+    <div class="sys-head">多异构无人平台数字孪生硬件系统</div>
+    <div class="sys-body">
+      <div class="sub-panel">
+        <div class="sub-title">端侧载体感知与执行硬件</div>
+        <div class="kv-line"><strong>通导与感知：</strong>GNSS / 惯导 / 激光雷达 / 多光谱视觉 / 毫米波</div>
+        <div class="kv-line"><strong>计算与执行：</strong>边缘 GPU 节点 / 工业交换机 / 嵌入式控制器 / UPS</div>
+      </div>
+      <div class="bi-row"><span class="down">⬇ 实时状态与多源感知</span><span class="up">⬆ 协同任务与控制指令</span></div>
+      <div class="sub-panel">
+        <div class="sub-title">端-边-云高可靠通信网络硬件</div>
+        <div class="two-grid">
+          <div class="mini-card"><h4>集群自组网 · 近场直连</h4><p>低时延高带宽节点间协同</p></div>
+          <div class="mini-card"><h4>多链路网关 · 4G/5G+卫星</h4><p>广域冗余备份与抗干扰回传</p></div>
+        </div>
+      </div>
+      <div class="bi-row"><span class="down">⬇ 多源态势汇聚回传</span><span class="up">⬆ 中心决策指令下发</span></div>
+      <div class="sub-panel">
+        <div class="sub-title">地面/岸基智能控制中心硬件</div>
+        <div class="kv-line"><strong>操控与展示：</strong>便携指挥终端 / 远程交互操控台 / 全景态势大屏</div>
+        <div class="kv-line"><strong>算力与保障：</strong>实时仿真服务器 / GPU 算力集群 / AI 推理节点</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Center Bridge -->
+  <div class="bridge-col">
+    <div class="arrow-pair">
+      <svg viewBox="0 0 130 36" width="130" height="36">
+        <line x1="6" y1="10" x2="112" y2="10" stroke="#1565C0" stroke-width="3"/>
+        <polygon points="110,4 124,10 110,16" fill="#1565C0"/>
+        <line x1="124" y1="26" x2="18" y2="26" stroke="#64748B" stroke-width="2.5"/>
+        <polygon points="20,20 6,26 20,32" fill="#64748B"/>
+      </svg>
+    </div>
+    <div class="bridge-badge">标准交互接口<br/>虚实双向同步<br/>统一算力调度</div>
+    <div class="arrow-pair">
+      <svg viewBox="0 0 130 36" width="130" height="36">
+        <line x1="6" y1="10" x2="112" y2="10" stroke="#64748B" stroke-width="2.5"/>
+        <polygon points="110,4 124,10 110,16" fill="#64748B"/>
+        <line x1="124" y1="26" x2="18" y2="26" stroke="#B91C1C" stroke-width="3"/>
+        <polygon points="20,20 6,26 20,32" fill="#B91C1C"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Right Dual Software Systems -->
+  <div class="right-stack">
+    <div class="sys-box">
+      <div class="sys-head">数字孪生智能推演软件系统</div>
+      <div class="sys-body">
+        <div class="sub-panel">
+          <div class="sub-title">图形化模型构建与多层引擎框架</div>
+          <div class="flow-strip">
+            <div class="flow-chip">标准化接入</div><span style="font-weight:900;color:#1565C0;">➜</span>
+            <div class="flow-chip">拖拽集成封装</div><span style="font-weight:900;color:#1565C0;">➜</span>
+            <div class="flow-chip">动态运行迭代</div>
+          </div>
+        </div>
+        <div class="two-grid">
+          <div class="mini-card"><h4>在线虚实同步</h4><p>物理状态实时映射 · 数字体快速组合</p></div>
+          <div class="mini-card"><h4>离线推演与超前预测</h4><p>极端场景验证 · 历史案例记录回放</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sys-box">
+      <div class="sys-head">异构集群自主协同操控软件系统</div>
+      <div class="sys-body">
+        <div class="two-grid">
+          <div class="mini-card"><h4>端侧轻量化可部署</h4><p>低功耗推理与自主容错</p></div>
+          <div class="mini-card"><h4>多级自主编队组网</h4><p>动态聚散重构 · 集中/分布式切换</p></div>
+        </div>
+        <div class="sub-panel">
+          <div class="sub-title">中心-端侧协同操控闭环</div>
+          <div class="flow-strip">
+            <div class="flow-chip">中心指挥推演</div><span style="font-weight:900;color:#1565C0;">➜</span>
+            <div class="flow-chip">多链可靠传输</div><span style="font-weight:900;color:#1565C0;">➜</span>
+            <div class="flow-chip">端侧感知解算</div><span style="font-weight:900;color:#1565C0;">➜</span>
+            <div class="flow-chip">集群自主控制</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

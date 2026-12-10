@@ -1,0 +1,172 @@
+{
+  "title": "科研成果汇报与报奖示范 PPT（5大母版全流程样例）",
+  "slides": [
+    {
+      "template": "innovation-2col-bridge",
+      "section_title": "2. 技术创新点",
+      "institution": "SCI-DIAGRAM LAB",
+      "slide_title": "创新点1：创建了基于数字孪生的异构集群自主协同技术体系",
+      "summary_runs": [
+        { "text": "在系统总体设计方面，", "bold": true, "color": "B91C1C" },
+        { "text": "提出了面向分布式多异构平台的", "bold": true, "color": "0F3A7D" },
+        { "text": "虚实共生运行算法、通信-计算-决策-控制一体化", "bold": true, "color": "B91C1C" },
+        { "text": "软硬件综合技术体系，形成完整自主协同设计方案。", "bold": true, "color": "0F3A7D" }
+      ],
+      "left_column": {
+        "header": "异构集群数字孪生硬件系统",
+        "blocks": [
+          { "title": "端侧载体硬件", "lines": ["通导与感知：GNSS / 惯导 / 激光雷达 / 多光谱视觉", "计算与执行：边缘 GPU 节点 / 交换机 / 控制器 / UPS"] },
+          { "title": "端-边-云通信硬件", "lines": ["集群自组网 · 近场直连  |  双 WAN 网关 · 4G/5G+卫星"] },
+          { "title": "中心控制硬件系统", "lines": ["操控与展示：便携控制站 / 远程操控台 / 态势大屏", "算力与保障：实时仿真服务器 / GPU 集群 / AI 节点"] }
+        ]
+      },
+      "bridge_text": "标准接口\n虚实交互\n统一调度",
+      "right_top": {
+        "header": "数字孪生智能推演软件系统",
+        "flow": ["标准化接入", "拖拽集成封装", "动态运行迭代"],
+        "cards": [
+          { "title": "在线虚实同步", "desc": "状态实时映射 · 数字体快速组合" },
+          { "title": "离线推演与超前预测", "desc": "极端场景验证 · 历史案例记录回放" }
+        ]
+      },
+      "right_bottom": {
+        "header": "集群自主协同操控软件系统",
+        "cards": [
+          { "title": "端侧轻量化可部署", "desc": "低功耗推理 · 动态聚散重构" },
+          { "title": "多级自主编队组网", "desc": "集中规划与分布式无缝切换" }
+        ],
+        "flow": ["中心指挥推演", "多链通信传输", "端侧感知解算", "集群协同控制"]
+      },
+      "conclusion_runs": [
+        { "text": "实现", "bold": true, "color": "0F3A7D" },
+        { "text": "异构平台统一接入、虚实状态在线同步、算力协同调度与端云闭环控制", "bold": true, "color": "B91C1C" },
+        { "text": "，达到国际先进水平。", "bold": true, "color": "0F3A7D" }
+      ],
+      "footer_motto": "求实创新 · 追求卓越"
+    },
+    {
+      "template": "innovation-arch-platform",
+      "section_title": "2. 技术创新点",
+      "institution": "SCI-DIAGRAM LAB",
+      "slide_title": "创新点1：研发了“在线-离线”混合运行柔性数字孪生软件平台",
+      "summary_runs": [
+        { "text": "在软件平台设计方面，", "bold": true, "color": "B91C1C" },
+        { "text": "提出了多任务柔性架构与“在线-离线”混合运行数智底座，支持多数字体模型的", "bold": true, "color": "0F3A7D" },
+        { "text": "拖拽集成、层级封装、动态运行", "bold": true, "color": "B91C1C" },
+        { "text": "。", "bold": true, "color": "0F3A7D" }
+      ],
+      "left_panel": {
+        "badge": "总体分层架构",
+        "image_path": "examples/outputs/layered-5tier-stack.png",
+        "fallback_layers": [
+          "生态层：全生命周期需求迭代",
+          "应用层：多场景智能协同应用",
+          "功能构件层：建模 · 交互 · 感知",
+          "基础构件层：模型库 · 算法库 · 总线",
+          "数智底座层：并行协同 · 动态数据管理"
+        ]
+      },
+      "right_panel": {
+        "badge": "图形化操作平台",
+        "platform_title": "智能集群数字孪生集成基础平台",
+        "top_nodes": ["数字体构建", "孪生推演引擎", "物理体信息引擎"],
+        "bottom_nodes": ["模型库管理", "共性算法库", "数据资产管理"],
+        "image_path": "assets/images/drone-quadcopter-3d.png"
+      },
+      "conclusion_runs": [
+        { "text": "实现", "bold": true, "color": "0F3A7D" },
+        { "text": "多粒度数字体模型构建、多层级系统设计与模型迭代学习", "bold": true, "color": "B91C1C" },
+        { "text": "，解决复杂系统解耦难题。", "bold": true, "color": "0F3A7D" }
+      ],
+      "footer_motto": "求实创新 · 追求卓越"
+    },
+    {
+      "template": "showcase-3card",
+      "section_title": "2. 技术创新点",
+      "institution": "SCI-DIAGRAM LAB",
+      "slide_title": "创新点2：攻克了多模态智能感知与时空对齐基准数据集构建技术",
+      "summary_runs": [
+        { "text": "在多模态数据采集方面，", "bold": true, "color": "B91C1C" },
+        { "text": "提出了多源传感器", "bold": true, "color": "0F3A7D" },
+        { "text": "高精度时空对齐与统一标定", "bold": true, "color": "B91C1C" },
+        { "text": "算法，研制轻量化感知载荷并构建标准化多模态联合数据集。", "bold": true, "color": "0F3A7D" }
+      ],
+      "cards": [
+        {
+          "badge": "轻量化边缘感知载体",
+          "image_path": "assets/images/drone-quadcopter-3d.png",
+          "caption": "集成可见光、热红外与激光雷达硬件同步触发采集"
+        },
+        {
+          "badge": "多算法融合识别引擎",
+          "image_path": "examples/outputs/multi-algo-fusion.png",
+          "caption": "多模型并行寻优融合与低置信度人工快捷复检闭环"
+        },
+        {
+          "badge": "国自然技术路线评测",
+          "image_path": "examples/outputs/nsfc-3tier-framework.png",
+          "caption": "覆盖全天候复杂工况的数据预处理与自成长预测验证"
+        }
+      ],
+      "conclusion_runs": [
+        { "text": "创建", "bold": true, "color": "0F3A7D" },
+        { "text": "典型复杂场景、多模态、多平台联合基准数据集与算法引擎", "bold": true, "color": "B91C1C" },
+        { "text": "，有力支撑模型评测与工程落地。", "bold": true, "color": "0F3A7D" }
+      ],
+      "footer_motto": "求实创新 · 追求卓越"
+    },
+    {
+      "template": "benchmark-table",
+      "section_title": "3. 技术先进性与成果",
+      "institution": "SCI-DIAGRAM LAB",
+      "slide_title": "技术先进性对比：核心指标与国内外代表性方案对标",
+      "columns": ["序号", "指标名称", "国外典型案例", "国内典型案例", "本项目方案", "先进程度"],
+      "rows": [
+        [
+          "1",
+          "异构集群数智底座",
+          "商业封闭架构：单机绑定，模型扩展性受限",
+          "以在线运行为主，缺乏快速建模与解耦能力",
+          "采用“在线-离线”混合运行模式，支持模型快速构建与多层级封装",
+          "国际领先"
+        ],
+        [
+          "2",
+          "虚实数据交互标准",
+          "传统仿真接口：未充分支持集群硬件实时交互",
+          "缺乏跨平台统一语义标准",
+          "首创面向异构集群的统一交互标准，支持虚实同步与跨平台互通",
+          "国际领先"
+        ],
+        [
+          "3",
+          "自主协同操控架构",
+          "以单机遥控或静态预编航线为主",
+          "多采用集中式控制，弱网下缺乏自主推演",
+          "端侧轻量化部署、自主编队重构、集中与分布式动态切换",
+          "国际先进"
+        ]
+      ],
+      "footer_motto": "求实创新 · 追求卓越"
+    },
+    {
+      "template": "hub-spoke-5case",
+      "section_title": "4. 项目应用情况",
+      "institution": "SCI-DIAGRAM LAB",
+      "slide_title": "典型场景试点与规模化应用全景",
+      "hub": {
+        "title": "异构无人集群\n智能协同技术平台",
+        "tags": ["数字孪生", "自主导航", "多模态感知", "集群协同", "远程管控"],
+        "image_path": "assets/images/drone-quadcopter-3d.png"
+      },
+      "cases": [
+        { "id": "1", "title": "典型场景一：广域空地协同智能巡检", "bullets": ["多源环境感知", "路径风险预警", "虚实并行仿真"] },
+        { "id": "2", "title": "典型场景二：复杂站场精细化自主作业", "bullets": ["高精度轨迹预报", "环境数字化重构", "地面站协同监控"] },
+        { "id": "3", "title": "典型场景三：多机编队联合测试验证", "bullets": ["仿真预演闭环", "实装高频执行", "全量数据回溯"] },
+        { "id": "4", "title": "典型场景四：跨区域应急联演与故障处置", "bullets": ["任务前虚拟推演", "异常秒级重调度", "航线时空协同"] },
+        { "id": "5", "title": "典型场景五：工业港口与远域智能操控", "bullets": ["自主避障与靠泊", "多工况能效优化", "远程态势接管"] }
+      ],
+      "footer_motto": "求实创新 · 追求卓越"
+    }
+  ]
+}

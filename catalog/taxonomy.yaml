@@ -1,0 +1,26 @@
+categories:
+  roadmap:
+    label: Technical Roadmap / Grant Framework
+    description: NSFC proposals, project research routes, multi-column evaluation matrices.
+  architecture:
+    label: System & Platform Architecture
+    description: Multi-layer OS/IoT stacks, hardware-software dual-domain bridges, closed-loop intelligent decision architectures.
+  flowchart:
+    label: Algorithm & Engineering Flowchart
+    description: Multi-algorithm fusion pipelines, QA/human-in-the-loop flows, field-edge-cloud swimlane workflows.
+  slides:
+    label: Academic & Award PPTX Templates
+    description: Native editable 16:9 widescreen layouts for defense, innovation highlights, benchmarks, and case showcases.
+
+topologies:
+  - 3tier-left-rail
+  - 4col-vertical-flow
+  - 5tier-horizontal-stack
+  - 2col-bridge
+  - closed-loop-cycle
+  - multi-branch-fusion
+  - 4lane-swimlane
+  - arch-plus-platform
+  - 3card-showcase
+  - benchmark-matrix
+  - hub-spoke-5case

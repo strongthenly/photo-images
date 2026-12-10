@@ -1,0 +1,33 @@
+{
+  "id": "research-modern-multi",
+  "name": "Modern Multi-Layer Distributed Architecture",
+  "description": "Modern high-clarity multi-accent palette designed for OS/IoT distributed platforms, multi-agent task scheduling, and closed-loop decision architectures.",
+  "canvas": {
+    "background": "#FFFFFF",
+    "default_width": 1600,
+    "default_height": 900,
+    "padding": 24
+  },
+  "typography": {
+    "font_family": "\"Segoe UI\", \"Microsoft YaHei\", \"PingFang SC\", \"Noto Sans SC\", sans-serif",
+    "banner_px": 20,
+    "layer_title_px": 15,
+    "node_title_px": 13.5,
+    "detail_px": 11.5
+  },
+  "colors": {
+    "ink_primary": "#1D2A3A",
+    "ink_secondary": "#607086",
+    "navy_core": "#082B6F",
+    "tech_blue": "#1557B0",
+    "bright_blue": "#1F6FEB",
+    "teal": "#0D879E",
+    "cyan": "#11A8C7",
+    "emerald": "#17663D",
+    "purple": "#6B46C1",
+    "indigo": "#4A2B8A",
+    "warm_bronze": "#846546",
+    "surface_bg": "#F8FAFC",
+    "card_border": "#D8E2EE"
+  }
+}

@@ -1,0 +1,10 @@
+id: innovation-arch-platform
+category: slides
+title: 报奖/汇报 PPT — 左分层架构 + 右操作平台展示页
+topology: arch-plus-platform
+style: award-report-redblue
+canvas: { width_in: 13.333, height_in: 7.5 }
+best_for:
+  - 展示软件系统总体架构（左侧嵌入高清分层架构图）与可视化操作平台（右侧实景/界面卡片）
+  - 适合“自主研发首套系统/平台”类成果汇报页
+renderer: scripts/build_pptx.py

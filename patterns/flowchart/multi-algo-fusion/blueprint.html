@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<title>多算法融合识别与质量评估流程图模板</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1600px; height: 860px; background: #FFFFFF; padding: 24px 28px;
+    font-family: "Microsoft YaHei", "SimHei", Arial, sans-serif; color: #111820; overflow: hidden;
+  }
+  .wrap { width: 100%; height: 100%; display: flex; flex-direction: column; gap: 14px; }
+  .header {
+    display: flex; justify-content: space-between; align-items: center;
+    border-bottom: 2.5px solid #164A7D; padding-bottom: 10px;
+  }
+  .header h1 { font-size: 23px; color: #164A7D; font-weight: 800; }
+  .legend { display: flex; gap: 14px; font-size: 13px; font-weight: 700; }
+  .dot { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 5px; vertical-align: middle; }
+  .stages {
+    flex: 1; display: grid; grid-template-columns: 1fr 24px 1fr 24px 1fr 24px 1.15fr; align-items: stretch;
+  }
+  .stage {
+    border: 1.8px solid #8BA1B4; border-radius: 10px; background: #F4F8FC;
+    display: flex; flex-direction: column; overflow: hidden;
+  }
+  .stage-head {
+    background: #245686; color: #FFF; padding: 12px 10px; text-align: center;
+    font-size: 16px; font-weight: 800;
+  }
+  .stage-body {
+    flex: 1; padding: 14px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+  }
+  .node {
+    background: #FFFFFF; border: 1.5px solid #4675A5; border-radius: 7px;
+    padding: 11px 12px; text-align: center;
+  }
+  .node strong { display: block; font-size: 14.5px; color: #164A7D; margin-bottom: 4px; }
+  .node span { font-size: 12px; color: #4D6073; line-height: 1.35; display: block; }
+  .node-accent { background: #E9F2FB; border-color: #245686; border-width: 1.8px; }
+  .node-alert { background: #FDF2F2; border: 1.8px dashed #BF4340; }
+  .node-alert strong { color: #BF4340; }
+  .parallel { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .tri { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+  .mini {
+    background: #FFF; border: 1.3px solid #8BA1B4; border-radius: 6px; padding: 10px 6px;
+    text-align: center; font-size: 13px; font-weight: 700; color: #164A7D;
+  }
+  .v-arr { text-align: center; color: #2F65A3; font-size: 16px; font-weight: 900; line-height: 1; }
+  .h-arr { display: flex; align-items: center; justify-content: center; color: #164A7D; font-size: 22px; font-weight: 900; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <h1>多阶段视觉定位 — 多算法融合识别 — 质量评估闭环流程</h1>
+    <div class="legend">
+      <span><i class="dot" style="background:#245686;"></i>核心处理模块</span>
+      <span><i class="dot" style="background:#E9F2FB;border:1px solid #245686;"></i>融合/约束决策</span>
+      <span><i class="dot" style="background:#FDF2F2;border:1px dashed #BF4340;"></i>异常告警与人工复检</span>
+    </div>
+  </div>
+  <div class="stages">
+    <!-- Stage 1 -->
+    <div class="stage">
+      <div class="stage-head">① 目标定位与风格路由</div>
+      <div class="stage-body">
+        <div class="node"><strong>原始工业影像输入</strong><span>多光照 / 多角度目标图像</span></div>
+        <div class="v-arr">▼</div>
+        <div class="node node-accent"><strong>目标检测外框定位</strong><span>输出二维外框与置信度信号</span></div>
+        <div class="v-arr">▼</div>
+        <div class="parallel">
+          <div class="mini">颜色/材质<br/>风格分类</div>
+          <div class="mini">专用图像<br/>增强预处理</div>
+        </div>
+        <div class="v-arr">▼</div>
+        <div class="node node-alert"><strong>姿态偏差与辅助引导</strong><span>识别异常偏移 → 反馈采集终端补拍</span></div>
+      </div>
+    </div>
+    <div class="h-arr">➜</div>
+
+    <!-- Stage 2 -->
+    <div class="stage">
+      <div class="stage-head">② 版式分块与文本分行</div>
+      <div class="stage-body">
+        <div class="node"><strong>按类选用专用分块算法</strong><span>自适应匹配不同版面风格</span></div>
+        <div class="v-arr">▼</div>
+        <div class="parallel">
+          <div class="mini">普通文本<br/>区域分块</div>
+          <div class="mini">表格线框<br/>去框提取</div>
+        </div>
+        <div class="v-arr">▼</div>
+        <div class="node"><strong>专用文本分行检测</strong><span>逐块定位精细文字行边界框</span></div>
+        <div class="v-arr">▼</div>
+        <div class="node node-accent"><strong>分块与分行后处理</strong><span>去除重叠框 · 合并断裂行 · 消除歧义</span></div>
+      </div>
+    </div>
+    <div class="h-arr">➜</div>
+
+    <!-- Stage 3 -->
+    <div class="stage">
+      <div class="stage-head">③ 多算法逐行融合识别</div>
+      <div class="stage-body">
+        <div class="node"><strong>归一化单行图像切片</strong><span>透视矫正与对比度均衡</span></div>
+        <div class="v-arr">▼</div>
+        <div class="tri">
+          <div class="mini">识别<br/>算法 A</div>
+          <div class="mini">识别<br/>算法 B</div>
+          <div class="mini">专用<br/>算法 C</div>
+        </div>
+        <div class="v-arr">▼</div>
+        <div class="node node-accent"><strong>多路对比寻优融合</strong><span>字符级置信度投票与一致性校验</span></div>
+        <div class="v-arr">▼</div>
+        <div class="node"><strong>结构化文本碎片输出</strong><span>带空间坐标的候选键值对集合</span></div>
+      </div>
+    </div>
+    <div class="h-arr">➜</div>
+
+    <!-- Stage 4 -->
+    <div class="stage">
+      <div class="stage-head">④ 信息还原与质量评估</div>
+      <div class="stage-body">
+        <div class="node"><strong>规则与语义约束还原</strong><span>空间邻近约束 · 含义连续性 · 字段规范校验</span></div>
+        <div class="v-arr">▼</div>
+        <div class="node node-accent"><strong>多维质量自动评估</strong><span>图像清晰度 · 遮挡/污渍检测 · 文本逻辑一致性</span></div>
+        <div class="v-arr">▼</div>
+        <div class="parallel">
+          <div class="node" style="border-color:#17663D;background:#EFF6EB;"><strong style="color:#17663D;">高置信度通过</strong><span>输出结构化台账结果</span></div>
+          <div class="node node-alert"><strong>异常问题报表</strong><span>标红待改字段 → 人工快捷复检闭环</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

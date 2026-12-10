@@ -1,0 +1,15 @@
+id: closed-loop-system
+category: architecture
+title: 任务编排—数据融合—智能决策三链闭环架构图
+topology: closed-loop-cycle
+style: research-modern-multi
+canvas: { width: 1600, height: 820 }
+best_for:
+  - 集群任务调度与多源数据融合决策闭环
+  - 任务链 + 数据链 + 反馈链协同架构
+  - 附带顶部/右侧核心 KPI 增益指标（效率↑ / 响应速度↑ / 自主性↑）
+slots:
+  - inputs[3]: 左侧异构输入源卡片
+  - stages[3]: 中间核心三阶段（编排调度 / 多源融合 / 智能决策）
+  - feedback_loop: 底部闭环反馈回流条
+  - kpi_metrics[3]: 右侧量化增益成果卡

@@ -1,0 +1,14 @@
+id: layered-5tier-stack
+category: architecture
+title: 五层分布式系统与数据底座总体架构图
+topology: 5tier-horizontal-stack
+style: research-modern-multi
+canvas: { width: 1600, height: 900 }
+best_for:
+  - 操作系统底座/物联网/分布式异构设备接入总体架构
+  - 自底向上（接入层→适配层→抽象层→治理层→标准底座/应用层）体系结构
+  - 课题研究内容与工程系统分层设计图
+slots:
+  - header_title: 顶部总标题与数据流方向副标题
+  - layers[5]: 5 个横向层级（每层含左侧色标名 + 3~4 个核心功能子卡）
+  - side_vertical_bar: 右侧纵向贯穿规范/安全/标准约束栏

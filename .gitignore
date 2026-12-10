@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Keep raw un-desensitized user uploads out of git by default
+inbox/*
+!inbox/.gitkeep
+
+# Temporary render artifacts
+*.tmp.html
+*.tmp.png

@@ -1,0 +1,10 @@
+id: innovation-2col-bridge
+category: slides
+title: 报奖/汇报 PPT — 创新点双栏软硬桥接页
+topology: 2col-bridge
+style: award-report-redblue
+canvas: { width_in: 13.333, height_in: 7.5 }
+best_for:
+  - 技术创新点总体技术体系汇报页
+  - 左侧硬件栈 + 中央交互桥 + 右侧双软件模块 + 顶部红字摘要 + 底部红色加粗结论
+renderer: scripts/build_pptx.py

@@ -1,0 +1,18 @@
+id: nsfc-3tier-framework
+category: roadmap
+title: NSFC 三段式技术路线与算法闭环框架
+topology: 3tier-left-rail
+style: nsfc-roadmap
+canvas: { width: 1600, height: 900 }
+best_for:
+  - 国自然/基金标书技术路线图
+  - 数据驱动+深度学习+强化学习闭环算法框架
+  - 论文总体方法论框图 (Overview Framework)
+slots:
+  - research_object: 顶栏研究对象标题
+  - left_preprocess: 左上数据预处理与特征提取模块
+  - left_network: 左下神经网络特征映射模块 (可嵌入 components/mlp-network.svg)
+  - right_core_top: 右上核心降维/编码/建模机制
+  - right_core_bottom: 右下门控记忆/知识积累模块 (可嵌入 components/gru-cell.svg)
+  - feedback_loop: 底部环境交互与奖励反馈闭环
+  - expected_outcome: 底栏预期成果标题

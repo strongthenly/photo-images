@@ -1,0 +1,10 @@
+id: hub-spoke-5case
+category: slides
+title: 报奖/汇报 PPT — 中心辐射型五大应用案例全景页
+topology: hub-spoke-5case
+style: award-report-redblue
+canvas: { width_in: 13.333, height_in: 7.5 }
+best_for:
+  - 展示核心技术平台在 4~5 个典型场景/示范工程中的落地应用全景
+  - 中央椭圆核心主题 + 四周 5 张图文卡片，信息饱满而不杂乱
+renderer: scripts/build_pptx.py
