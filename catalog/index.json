@@ -5,7 +5,7 @@
     "styles": 4,
     "patterns": 12,
     "assets": 1,
-    "svg_components": 3
+    "svg_components": 4
   },
   "styles": [
     {
@@ -304,6 +304,20 @@
         "空间定位"
       ],
       "description": "Dual 3D coordinate system transformation diagram (Body frame O_b-X_bY_bZ_b to World frame O_w-X_wY_wZ_w)."
+    },
+    {
+      "id": "auto-connectors-js",
+      "path": "components/connectors.js",
+      "tags": [
+        "arrows",
+        "connectors",
+        "orthogonal",
+        "zero-offset",
+        "svg",
+        "自动连线",
+        "正交箭头"
+      ],
+      "description": "Zero-offset DOM-anchored SVG orthogonal rounded-elbow connector engine (SciConnectors.draw) that eliminates hardcoded arrow misalignment."
     }
   ]
 }

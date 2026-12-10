@@ -50,7 +50,13 @@ Choose your workflow based on the tools available in your current AI environment
      - **Presentation / Projector Mode (`1280×680`, mandatory for figures embedded inside PPTX)**: optimized for conference-room audiences 5–10m away — match PPTX figure slot ratio (~1.88:1) so zero secondary downscaling occurs; use **Module Titles 18–21px bold, Body Keywords 14.5–16.5px bold/semibold, Connector Pills 13.5–15px bold**; enforce **3-second scannability** (≤14 Chinese chars per line) and **never nest micro-text images inside sub-cards** (use clean zero-microtext hero visuals instead).
      - In PPTX slides themselves, keep header/summary compact so embedded figures span **≥5.0 in height**, and keep table/card body text **≥13–14pt**.
   3. **Typography stack**: `"Microsoft YaHei", "PingFang SC", "Noto Sans SC", "Segoe UI", Arial, sans-serif`; math variables in italic serif (`Times New Roman`, Georgia).
-  4. **Explicit arrows**: use clean SVG orthogonal/bezier arrows with `<marker>` arrowheads; never let arrows cut through text labels.
+  4. **Explicit Zero-Offset Orthogonal Arrows (`components/connectors.js`)**:
+     - **NEVER hardcode SVG overlay arrow pixel coordinates** over CSS Grid/Flex cards (drift causes misaligned or floating arrows).
+     - Load `components/connectors.js` and declare logical edges via `SciConnectors.draw([{ from, fromSide, fromFrac, to, toSide, toFrac, color, dashed, label }])`: it computes exact sub-pixel anchors via `getBoundingClientRect()`, routes smooth rounded orthogonal elbows, separates multi-port edges cleanly, and centers pill labels automatically.
+     - Anchor inputs strictly on Left/Top and outputs on Right/Bottom; use solid strokes for data/control pipelines and dashed strokes for feedback/isolation/safety gates.
+  5. **Golden-Ratio Proportions & Quantitative Sub-Panels (Nature / Science Robotics Standard)**:
+     - Avoid uniform equal-width text boxes (`1fr 1fr 1fr`) with dead vertical whitespace. Allocate space by information weight (**62/38 Golden Ratio split** between primary architecture and secondary proof/visual panels) and label sub-panels with crisp lowercase bold **`a`, `b`, `c`**.
+     - Whenever experimental telemetry or scheduling data exists, pair schematic flowcharts with **real quantitative sub-charts** (polar coverage clocks, aligned lifecycle Gantt timelines, clearance/safety audit curves) rather than pure text cards.
   5. **Color discipline**: strictly use HEX tokens from `styles/*.json`; keep canvas background pure `#FFFFFF` and card fills low-saturation tints (`#EEF5FC`, `#FDF2EC`, `#F4F8FC`, `#EFF6EB`).
   6. **Information density balance**: 8–12% breathing whitespace; group sibling nodes inside subtle dashed (`1.5px dashed`) or solid (`1.5px solid`) containers.
 
