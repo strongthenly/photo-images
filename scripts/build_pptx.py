@@ -23,6 +23,8 @@ from pptx import Presentation
 from pptx.dml.color import RGBColor
 from pptx.enum.shapes import MSO_SHAPE
 from pptx.enum.text import PP_ALIGN, MSO_ANCHOR
+from pptx.oxml import parse_xml
+from pptx.oxml.ns import nsdecls, qn
 from pptx.util import Inches, Pt
 
 
@@ -46,6 +48,27 @@ def hex_rgb(hex_str: str) -> RGBColor:
     return RGBColor(int(s[0:2], 16), int(s[2:4], 16), int(s[4:6], 16))
 
 
+def _apply_cjk_font(run, font_name: str = FONT_CN):
+    rPr = run._r.get_or_add_rPr()
+    for tag in ("a:latin", "a:ea", "a:cs"):
+        el = rPr.find(qn(tag))
+        if el is not None:
+            rPr.remove(el)
+    rPr.append(parse_xml(f'<a:latin {nsdecls("a")} typeface="Segoe UI"/>'))
+    rPr.append(parse_xml(f'<a:ea {nsdecls("a")} typeface="{font_name}"/>'))
+    rPr.append(parse_xml(f'<a:cs {nsdecls("a")} typeface="{font_name}"/>'))
+
+
+def _strip_shadow(shape):
+    shape.shadow.inherit = False
+    spPr = shape._element.spPr
+    for tag in ("a:effectLst", "a:effectDag"):
+        el = spPr.find(qn(tag))
+        if el is not None:
+            spPr.remove(el)
+    spPr.append(parse_xml(f"<a:effectLst {nsdecls('a')}/>"))
+
+
 def set_text_runs(tf, runs: list[dict], font_size: float = 13.5, align=PP_ALIGN.LEFT):
     tf.word_wrap = True
     tf.vertical_anchor = MSO_ANCHOR.MIDDLE
@@ -58,6 +81,7 @@ def set_text_runs(tf, runs: list[dict], font_size: float = 13.5, align=PP_ALIGN.
         r.font.size = Pt(item.get("size", font_size))
         r.font.bold = item.get("bold", False)
         r.font.color.rgb = hex_rgb(item.get("color", "1E293B"))
+        _apply_cjk_font(r, FONT_CN)
 
 
 def add_box(
@@ -85,6 +109,7 @@ def add_box(
         sh.line.width = Pt(border_pt)
     if rounded and len(sh.adjustments) > 0:
         sh.adjustments[0] = 0.08
+    _strip_shadow(sh)
     return sh
 
 
@@ -115,6 +140,7 @@ def add_label(
     r.font.size = Pt(size)
     r.font.bold = bold
     r.font.color.rgb = color
+    _apply_cjk_font(r, FONT_CN)
     return tb
 
 

@@ -37,13 +37,13 @@
       const m = document.createElementNS(NS, "marker");
       m.setAttribute("id", id);
       m.setAttribute("viewBox", "0 0 10 10");
-      m.setAttribute("refX", "8.6");
+      m.setAttribute("refX", "8.4");
       m.setAttribute("refY", "5");
-      m.setAttribute("markerWidth", "6.2");
-      m.setAttribute("markerHeight", "6.2");
+      m.setAttribute("markerWidth", "5.6");
+      m.setAttribute("markerHeight", "5.6");
       m.setAttribute("orient", "auto");
       const p = document.createElementNS(NS, "path");
-      p.setAttribute("d", "M 0.5 1.2 L 9.2 5 L 0.5 8.8 L 2.2 5 Z");
+      p.setAttribute("d", "M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.4 5 Z");
       p.setAttribute("fill", color);
       m.appendChild(p);
       defs.appendChild(m);
