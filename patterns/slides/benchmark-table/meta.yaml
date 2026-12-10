@@ -1,0 +1,10 @@
+id: benchmark-table
+category: slides
+title: 报奖/汇报 PPT — 国内外技术先进性对标表格页
+topology: benchmark-matrix
+style: award-report-redblue
+canvas: { width_in: 13.333, height_in: 7.5 }
+best_for:
+  - 国内外代表性成果/竞品与本项目关键指标对比
+  - 报奖材料、项目鉴定、基金中期/结题核心“先进性证明”页
+renderer: scripts/build_pptx.py

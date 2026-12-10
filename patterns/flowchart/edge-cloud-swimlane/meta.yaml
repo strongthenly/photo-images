@@ -1,0 +1,14 @@
+id: edge-cloud-swimlane
+category: flowchart
+title: 计划—现场—边端—云端四泳道业务闭环流程图
+topology: 4lane-swimlane
+style: engineering-slate-blue
+canvas: { width: 1600, height: 820 }
+best_for:
+  - 端边云协同作业/数据采集/核查归档全业务流程
+  - 跨角色/跨节点（云端计划→现场采集→边端分析→云端复核与补采回流）泳道图
+  - 工程实施方案与运行机制框图
+slots:
+  - lanes[4]: 4 个纵向/横向泳道（名称 + 递进流程节点）
+  - decision_branches: 分支判定节点（通过归档 / 异常待核 / 下发补采）
+  - loopback_path: 异常补采回流至现场采集的闭环链路

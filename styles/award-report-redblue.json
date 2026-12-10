@@ -1,0 +1,36 @@
+{
+  "id": "award-report-redblue",
+  "name": "Academic Award & Project Report Deck",
+  "description": "High-authority university/enterprise defense & science-award PPTX palette combining deep navy structure with crimson emphasis highlights.",
+  "slide": {
+    "aspect_ratio": "16:9",
+    "width_in": 13.333,
+    "height_in": 7.5,
+    "background": "#FFFFFF"
+  },
+  "typography": {
+    "font_family_cn": "Microsoft YaHei",
+    "font_family_en": "Segoe UI",
+    "section_pt": 24,
+    "subtitle_pt": 20,
+    "summary_pt": 13.5,
+    "card_header_pt": 13,
+    "body_pt": 11,
+    "conclusion_pt": 16,
+    "footer_pt": 10
+  },
+  "colors": {
+    "section_red": "#B91C1C",
+    "navy_title": "#0F3A7D",
+    "primary_blue": "#1565C0",
+    "table_header_blue": "#4472C4",
+    "frame_border_blue": "#5B8EC9",
+    "summary_bg": "#F3F5F8",
+    "card_bg": "#F8FAFC",
+    "card_border": "#CBD5E1",
+    "ink_dark": "#1E293B",
+    "ink_muted": "#475569",
+    "accent_red": "#C62828",
+    "divider_gray": "#94A3B8"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "engineering-slate-blue",
+  "name": "Engineering Algorithm & Pipeline Slate Blue",
+  "description": "Crisp slate-blue technical palette extracted from engineering OCR/YOLO algorithm flowcharts, 3D point-cloud pipelines, and edge-cloud swimlanes.",
+  "canvas": {
+    "background": "#FFFFFF",
+    "default_width": 1600,
+    "default_height": 900,
+    "padding": 24
+  },
+  "typography": {
+    "font_family": "\"Microsoft YaHei\", \"SimHei\", \"Noto Sans SC\", Arial, sans-serif",
+    "stage_title_px": 17,
+    "node_title_px": 14,
+    "detail_px": 12
+  },
+  "colors": {
+    "navy_deep": "#164A7D",
+    "steel_primary": "#245686",
+    "steel_mid": "#2F65A3",
+    "steel_light": "#4675A5",
+    "slate_muted": "#4D6073",
+    "surface_soft": "#E9F2FB",
+    "surface_ultra_light": "#F4F8FC",
+    "border_steel": "#8BA1B4",
+    "border_subtle": "#B5C3D0",
+    "alert_red": "#BF4340",
+    "alert_tint": "#FDF2F2",
+    "ink_dark": "#111820",
+    "ink_muted": "#526C84"
+  }
+}

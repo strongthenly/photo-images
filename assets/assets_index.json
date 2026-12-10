@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "assets": [
+    {
+      "id": "drone-quadcopter-3d",
+      "path": "assets/images/drone-quadcopter-3d.png",
+      "type": "3d-hardware-render",
+      "background": "white",
+      "tags": ["drone", "uav", "quadcopter", "inspection", "robotics", "3d", "无人机", "巡检"],
+      "description": "High-resolution 3D render of an industrial quadcopter drone with gimbal camera on a clean white background. Suitable for embedded diagram nodes, pose estimation illustrations, and PPTX hardware cards."
+    }
+  ],
+  "svg_components": [
+    {
+      "id": "mlp-network",
+      "path": "components/mlp-network.svg",
+      "tags": ["neural-network", "mlp", "deep-learning", "layers", "神经网络"],
+      "description": "Clean publication-grade 4-layer fully-connected neural network SVG block with input, hidden, and output nodes."
+    },
+    {
+      "id": "gru-cell",
+      "path": "components/gru-cell.svg",
+      "tags": ["gru", "rnn", "gate", "memory", "forgetting", "门控循环单元"],
+      "description": "Structured GRU / gated knowledge-accumulation cell SVG with reset gate r_t, update gate z_t, sigmoid, and tanh operations."
+    },
+    {
+      "id": "coord-3d",
+      "path": "components/coord-3d.svg",
+      "tags": ["coordinate", "3d", "pose", "point-cloud", "transform", "坐标系变换", "空间定位"],
+      "description": "Dual 3D coordinate system transformation diagram (Body frame O_b-X_bY_bZ_b to World frame O_w-X_wY_wZ_w)."
+    }
+  ]
+}

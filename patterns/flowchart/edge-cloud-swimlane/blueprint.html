@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<title>四阶段端边云协同泳道流程图模板</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1600px; height: 820px; background: #FFFFFF; padding: 26px 28px;
+    font-family: "Microsoft YaHei", "SimHei", Arial, sans-serif; color: #111820; overflow: hidden;
+  }
+  .wrap { width: 100%; height: 100%; display: flex; flex-direction: column; gap: 16px; }
+  .title { font-size: 23px; font-weight: 800; color: #164A7D; border-bottom: 2.5px solid #164A7D; padding-bottom: 8px; }
+  .lanes {
+    flex: 1; display: grid; grid-template-columns: 1fr 22px 1fr 22px 1.15fr 22px 1.2fr; align-items: stretch;
+  }
+  .lane {
+    border: 1.6px solid #8BA1B4; border-radius: 10px; background: #F4F8FC;
+    display: flex; flex-direction: column; overflow: hidden;
+  }
+  .lane-h {
+    background: #164A7D; color: #FFF; padding: 13px; text-align: center;
+    font-size: 17px; font-weight: 800; letter-spacing: 1px;
+  }
+  .lane-b {
+    flex: 1; padding: 14px; display: flex; flex-direction: column; justify-content: space-between; gap: 8px;
+  }
+  .step {
+    background: #FFF; border: 1.5px solid #4675A5; border-radius: 7px; padding: 11px 12px; text-align: center;
+  }
+  .step strong { display: block; font-size: 14.5px; color: #164A7D; margin-bottom: 3px; }
+  .step span { font-size: 12px; color: #4D6073; }
+  .step-hi { background: #E9F2FB; border-color: #164A7D; border-width: 1.8px; }
+  .branch-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .ok { background: #EFF6EB; border-color: #17663D; }
+  .ok strong { color: #17663D; }
+  .warn { background: #FDF2F2; border: 1.8px dashed #BF4340; }
+  .warn strong { color: #BF4340; }
+  .v { text-align: center; color: #2F65A3; font-size: 15px; font-weight: 900; line-height: 1; }
+  .h { display: flex; align-items: center; justify-content: center; color: #164A7D; font-size: 22px; font-weight: 900; }
+  .loop-bar {
+    height: 54px; border: 2px dashed #BF4340; background: #FDF2F2; border-radius: 8px;
+    display: flex; align-items: center; justify-content: space-between; padding: 0 28px;
+    font-size: 15px; font-weight: 800; color: #BF4340;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="title">端 — 边 — 云协同数据采集、智能分析与闭环复核工作流</div>
+  <div class="lanes">
+    <div class="lane">
+      <div class="lane-h">1. 制定采集计划</div>
+      <div class="lane-b">
+        <div class="step"><strong>编制核查任务清单</strong><span>确定目标对象、点位与优先级</span></div>
+        <div class="v">▼</div>
+        <div class="step"><strong>云端下发标准任务包</strong><span>包含历史台账与参考空间坐标</span></div>
+        <div class="v">▼</div>
+        <div class="step step-hi"><strong>出发前导入边端设备</strong><span>离线缓存校验，保障弱网作业</span></div>
+      </div>
+    </div>
+    <div class="h">➜</div>
+
+    <div class="lane">
+      <div class="lane-h" style="background:#245686;">2. 现场数据采集</div>
+      <div class="lane-b">
+        <div class="step"><strong>现场踏勘与安全准备</strong><span>办理作业手续 · 核对环境约束</span></div>
+        <div class="v">▼</div>
+        <div class="step"><strong>点位核对与自主起飞</strong><span>按预设航线抵达目标拍摄视角</span></div>
+        <div class="v">▼</div>
+        <div class="step step-hi"><strong>逐台取证与多源采集</strong><span>同步获取高清影像与激光点云</span></div>
+        <div class="v">▼</div>
+        <div class="step"><strong>降落交接与缺项初检</strong><span>原始数据导入边端算力节点</span></div>
+      </div>
+    </div>
+    <div class="h">➜</div>
+
+    <div class="lane">
+      <div class="lane-h" style="background:#2F65A3;">3. 边端分析与比对</div>
+      <div class="lane-b">
+        <div class="step"><strong>多模态识别与身份确认</strong><span>自动提取编号、影像与空间坐标</span></div>
+        <div class="v">▼</div>
+        <div class="step step-hi"><strong>自动匹配台账逐项比对</strong><span>核验属性一致性与完整性</span></div>
+        <div class="v">▼</div>
+        <div class="branch-row">
+          <div class="step ok"><strong>标记为通过</strong><span>资料齐全且字段完全一致</span></div>
+          <div class="step warn"><strong>生成问题清单</strong><span>缺失、模糊、归属或台账不符</span></div>
+        </div>
+        <div class="v">▼</div>
+        <div class="step"><strong>返站批量上传结果</strong><span>结构化结果与问题证据包同步</span></div>
+      </div>
+    </div>
+    <div class="h">➜</div>
+
+    <div class="lane">
+      <div class="lane-h" style="background:#164A7D;">4. 云端复核与反馈</div>
+      <div class="lane-b">
+        <div class="step"><strong>人工核对身份与变更记录</strong><span>对照最新台账快速图文定位</span></div>
+        <div class="v">▼</div>
+        <div class="branch-row">
+          <div class="step ok"><strong>无差异归档</strong><span>复核销项并入库归档</span></div>
+          <div class="step step-hi"><strong>确有差异</strong><span>审批后自动更新正式台账</span></div>
+        </div>
+        <div class="v">▼</div>
+        <div class="step warn"><strong>暂不能确认 / 需现场补采</strong><span>注明原因并下发定向补采工单</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="loop-bar">
+    <span>⟲ 异常补采闭环反馈</span>
+    <span>云端下发补采要求 → 现场补拍/补测/人工校录 → 回传数据并自动关联原问题单 → 二次核验销项</span>
+    <span>闭环率 100% ⟲</span>
+  </div>
+</div>
+</body>
+</html>

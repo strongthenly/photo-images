@@ -1,0 +1,13 @@
+---
+description: Scientific diagram, technical roadmap, algorithm architecture, flowchart, and academic PPTX generation knowledge base (sci-diagram-pptx).
+globs: ["**/*.html", "**/*.svg", "**/*.pptx", "**/deck*.json", "patterns/**/*", "examples/**/*"]
+alwaysApply: false
+---
+
+# Scientific Diagram & PPTX Skill (Cursor Adapter)
+
+When asked to create or refine scientific figures, technical roadmaps (e.g., NSFC), engineering architecture diagrams, flowcharts, or academic/award PPTX slides:
+1. Read `SKILL.md` and `catalog/index.json`.
+2. Select a matching layout blueprint from `patterns/` and style token JSON from `styles/`.
+3. Build figures as self-contained HTML+CSS+SVG and render via `python scripts/render_figure.py`.
+4. Build slides as JSON specs compiled via `python scripts/build_pptx.py` so every text box and table stays natively editable in PowerPoint.

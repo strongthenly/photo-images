@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+  <defs>
+    <style>
+      .lbl { font-family: "Microsoft YaHei", Arial, sans-serif; font-size: 11px; fill: #1E293B; font-weight: 600; }
+      .edge { stroke: #334155; stroke-width: 1.1; opacity: 0.72; }
+    </style>
+  </defs>
+  <!-- Layer headers -->
+  <text x="45" y="18" text-anchor="middle" class="lbl">输入层</text>
+  <text x="160" y="18" text-anchor="middle" class="lbl">隐藏层</text>
+  <text x="275" y="18" text-anchor="middle" class="lbl">输出层</text>
+  <!-- Edges Layer 1 -> Layer 2 -->
+  <g class="edge">
+    <line x1="45" y1="44" x2="120" y2="36"/><line x1="45" y1="44" x2="120" y2="68"/><line x1="45" y1="44" x2="120" y2="100"/><line x1="45" y1="44" x2="120" y2="148"/>
+    <line x1="45" y1="84" x2="120" y2="36"/><line x1="45" y1="84" x2="120" y2="68"/><line x1="45" y1="84" x2="120" y2="100"/><line x1="45" y1="84" x2="120" y2="148"/>
+    <line x1="45" y1="148" x2="120" y2="36"/><line x1="45" y1="148" x2="120" y2="68"/><line x1="45" y1="148" x2="120" y2="100"/><line x1="45" y1="148" x2="120" y2="148"/>
+  </g>
+  <!-- Edges Layer 2 -> Layer 3 -->
+  <g class="edge">
+    <line x1="120" y1="36" x2="200" y2="36"/><line x1="120" y1="36" x2="200" y2="68"/><line x1="120" y1="36" x2="200" y2="100"/><line x1="120" y1="36" x2="200" y2="148"/>
+    <line x1="120" y1="68" x2="200" y2="36"/><line x1="120" y1="68" x2="200" y2="68"/><line x1="120" y1="68" x2="200" y2="100"/><line x1="120" y1="68" x2="200" y2="148"/>
+    <line x1="120" y1="100" x2="200" y2="36"/><line x1="120" y1="100" x2="200" y2="68"/><line x1="120" y1="100" x2="200" y2="100"/><line x1="120" y1="100" x2="200" y2="148"/>
+    <line x1="120" y1="148" x2="200" y2="36"/><line x1="120" y1="148" x2="200" y2="68"/><line x1="120" y1="148" x2="200" y2="100"/><line x1="120" y1="148" x2="200" y2="148"/>
+  </g>
+  <!-- Edges Layer 3 -> Layer 4 -->
+  <g class="edge">
+    <line x1="200" y1="36" x2="275" y2="56"/><line x1="200" y1="36" x2="275" y2="96"/><line x1="200" y1="36" x2="275" y2="136"/>
+    <line x1="200" y1="68" x2="275" y2="56"/><line x1="200" y1="68" x2="275" y2="96"/><line x1="200" y1="68" x2="275" y2="136"/>
+    <line x1="200" y1="100" x2="275" y2="56"/><line x1="200" y1="100" x2="275" y2="96"/><line x1="200" y1="100" x2="275" y2="136"/>
+    <line x1="200" y1="148" x2="275" y2="56"/><line x1="200" y1="148" x2="275" y2="96"/><line x1="200" y1="148" x2="275" y2="136"/>
+  </g>
+  <!-- Input Nodes -->
+  <circle cx="45" cy="44" r="11" fill="#F4A261" stroke="#C85A28" stroke-width="1.5"/>
+  <circle cx="45" cy="84" r="11" fill="#F4A261" stroke="#C85A28" stroke-width="1.5"/>
+  <text x="45" y="122" text-anchor="middle" font-size="16" font-weight="bold" fill="#334155">⋮</text>
+  <circle cx="45" cy="148" r="11" fill="#F4A261" stroke="#C85A28" stroke-width="1.5"/>
+  <!-- Hidden Layer 1 -->
+  <circle cx="120" cy="36" r="11" fill="#90C2E7" stroke="#2B74B5" stroke-width="1.5"/>
+  <circle cx="120" cy="68" r="11" fill="#90C2E7" stroke="#2B74B5" stroke-width="1.5"/>
+  <circle cx="120" cy="100" r="11" fill="#90C2E7" stroke="#2B74B5" stroke-width="1.5"/>
+  <text x="120" y="128" text-anchor="middle" font-size="14" font-weight="bold" fill="#334155">⋮</text>
+  <circle cx="120" cy="148" r="11" fill="#90C2E7" stroke="#2B74B5" stroke-width="1.5"/>
+  <!-- Hidden Layer 2 -->
+  <circle cx="200" cy="36" r="11" fill="#90C2E7" stroke="#2B74B5" stroke-width="1.5"/>
+  <circle cx="200" cy="68" r="11" fill="#90C2E7" stroke="#2B74B5" stroke-width="1.5"/>
+  <circle cx="200" cy="100" r="11" fill="#90C2E7" stroke="#2B74B5" stroke-width="1.5"/>
+  <text x="200" y="128" text-anchor="middle" font-size="14" font-weight="bold" fill="#334155">⋮</text>
+  <circle cx="200" cy="148" r="11" fill="#90C2E7" stroke="#2B74B5" stroke-width="1.5"/>
+  <!-- Output Nodes -->
+  <circle cx="275" cy="56" r="11" fill="#97C97E" stroke="#528738" stroke-width="1.5"/>
+  <circle cx="275" cy="96" r="11" fill="#97C97E" stroke="#528738" stroke-width="1.5"/>
+  <circle cx="275" cy="136" r="11" fill="#97C97E" stroke="#528738" stroke-width="1.5"/>
+</svg>

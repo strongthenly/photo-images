@@ -1,0 +1,2 @@
+# Drop raw reference diagrams or PPTX screenshots here before running `scripts/ingest.py`.
+# Files in `inbox/` are gitignored by default to prevent accidentally pushing sensitive or un-desensitized research materials.

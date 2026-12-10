@@ -1,0 +1,37 @@
+{
+  "template": "showcase-3card",
+  "section_title": "2. 技术创新点",
+  "institution": "RESEARCH LAB",
+  "slide_title": "创新点2：攻克了多模态智能感知与时空对齐数据集构建技术",
+  "summary_runs": [
+    { "text": "在多模态数据采集方面，", "bold": true, "color": "B91C1C" },
+    { "text": "提出了多源传感器", "bold": true, "color": "0F3A7D" },
+    { "text": "高精度时空对齐与统一标定", "bold": true, "color": "B91C1C" },
+    { "text": "算法，研制了", "bold": true, "color": "0F3A7D" },
+    { "text": "轻量化边缘采集装置", "bold": true, "color": "B91C1C" },
+    { "text": "，搭建多模态联合数据管理系统。", "bold": true, "color": "0F3A7D" }
+  ],
+  "cards": [
+    {
+      "badge": "轻量化边缘感知装置",
+      "image_path": "assets/images/drone-quadcopter-3d.png",
+      "caption": "集成可见光、热红外与激光雷达同步触发采集"
+    },
+    {
+      "badge": "多模态数据管理系统",
+      "image_path": "",
+      "caption": "支持权限分级、自动标注校验与版本溯源检索"
+    },
+    {
+      "badge": "多平台联合基准数据集",
+      "image_path": "",
+      "caption": "覆盖全天候复杂工况（晴/雾/夜/强干扰）样本矩阵"
+    }
+  ],
+  "conclusion_runs": [
+    { "text": "创建", "bold": true, "color": "0F3A7D" },
+    { "text": "典型复杂场景、多模态、多平台联合基准数据集", "bold": true, "color": "B91C1C" },
+    { "text": "，有力支撑算法评测与泛化验证。", "bold": true, "color": "0F3A7D" }
+  ],
+  "footer_motto": "求实创新 · 追求卓越"
+}

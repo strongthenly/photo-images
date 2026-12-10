@@ -1,0 +1,14 @@
+id: nsfc-4col-eval
+category: roadmap
+title: NSFC 四列纵向评测与平台建设路线图
+topology: 4col-vertical-flow
+style: nsfc-roadmap
+canvas: { width: 1600, height: 820 }
+best_for:
+  - 研究成果共享平台与多维度性能评测路线图
+  - 四个平行课题/四大核心指标体系纵向拆解
+  - 标书验证方案与闭环反馈评估图
+slots:
+  - research_object: 顶栏研究对象
+  - columns[4]: 4 个彩色纵向柱（标题 + 4 个递进步骤卡片）
+  - expected_outcome: 底栏预期成果

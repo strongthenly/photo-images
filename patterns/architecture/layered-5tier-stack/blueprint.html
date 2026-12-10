@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<title>五层分布式系统总体架构图模板</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1600px; height: 900px; background: #FFFFFF; padding: 24px 28px;
+    font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+    color: #1D2A3A; overflow: hidden;
+  }
+  .canvas {
+    width: 100%; height: 100%; display: flex; flex-direction: column; gap: 14px;
+  }
+  .top-bar {
+    display: flex; align-items: baseline; justify-content: space-between;
+    border-bottom: 2.5px solid #082B6F; padding-bottom: 10px;
+  }
+  .top-title { font-size: 24px; font-weight: 800; color: #082B6F; }
+  .top-sub { font-size: 14px; font-weight: 700; color: #0D879E; background: #ECFEFF; padding: 4px 12px; border-radius: 99px; border: 1px solid #A5F3FC; }
+  .main-grid {
+    flex: 1; display: grid; grid-template-columns: 1fr 56px; gap: 14px;
+  }
+  .stack {
+    display: grid; grid-template-rows: 1fr 16px 1fr 16px 1fr 16px 1fr 16px 1fr;
+  }
+  .layer {
+    display: grid; grid-template-columns: 170px 1fr; border-radius: 10px;
+    overflow: hidden; border: 1.5px solid #D8E2EE; background: #F8FAFC;
+  }
+  .layer-badge {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    color: #FFF; padding: 10px; text-align: center;
+  }
+  .layer-badge .l-name { font-size: 17px; font-weight: 800; }
+  .layer-badge .l-en { font-size: 11px; opacity: 0.85; margin-top: 4px; letter-spacing: 0.5px; }
+  .layer-cards {
+    padding: 12px 16px; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 12px; align-items: center;
+  }
+  .card {
+    background: #FFF; border: 1.2px solid #CBD5E1; border-radius: 8px;
+    padding: 10px 14px; height: 100%; display: flex; flex-direction: column; justify-content: center; gap: 4px;
+    box-shadow: 0 1px 3px rgba(15,23,42,0.04);
+  }
+  .card-title { font-size: 15px; font-weight: 800; color: #1D2A3A; }
+  .card-desc { font-size: 12px; color: #607086; line-height: 1.35; }
+  .arrow-row {
+    display: flex; align-items: center; justify-content: space-around;
+    color: #1557B0; font-size: 13px; font-weight: 800;
+  }
+  .side-rail {
+    background: linear-gradient(180deg, #082B6F 0%, #1557B0 50%, #0D879E 100%);
+    color: #FFF; border-radius: 10px; writing-mode: vertical-rl; text-orientation: upright;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 16px; font-weight: 800; letter-spacing: 5px;
+  }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <div class="top-bar">
+    <div class="top-title">异构无人集群分布式操作系统与数据适配总体架构</div>
+    <div class="top-sub">设备接入 → 协议适配 → 服务抽象 → 数据治理 → 智能应用全链路</div>
+  </div>
+  <div class="main-grid">
+    <div class="stack">
+      <!-- L5 -->
+      <div class="layer">
+        <div class="layer-badge" style="background:#082B6F;"><div class="l-name">应用示范层</div><div class="l-en">APPLICATION</div></div>
+        <div class="layer-cards">
+          <div class="card"><div class="card-title">多机协同智能巡检</div><div class="card-desc">站内空地协同 · 航线自动编排 · 隐患闭环</div></div>
+          <div class="card"><div class="card-title">长距离通道自主巡查</div><div class="card-desc">广域目标感知 · 精细化缺陷识别 · 异常告警</div></div>
+          <div class="card"><div class="card-title">应急态势感知与处置</div><div class="card-desc">热红外/可见光融合 · 实时态势大屏 · 快速调度</div></div>
+        </div>
+      </div>
+      <div class="arrow-row"><span>▲ 业务服务调用</span><span>▼ 协同任务指令下发</span><span>▲ 试点反馈闭环</span></div>
+
+      <!-- L4 -->
+      <div class="layer">
+        <div class="layer-badge" style="background:#1557B0;"><div class="l-name">智能管控层</div><div class="l-en">ORCHESTRATION</div></div>
+        <div class="layer-cards">
+          <div class="card"><div class="card-title">自然语言意图解析</div><div class="card-desc">语义理解 · 实体约束抽取 · 安全规则校验</div></div>
+          <div class="card"><div class="card-title">异构集群动态调度</div><div class="card-desc">目标分解 · 能力匹配 · 冲突检测与重规划</div></div>
+          <div class="card"><div class="card-title">多源融合与智能决策</div><div class="card-desc">共享状态空间 · 风险评估 · 策略在线优化</div></div>
+        </div>
+      </div>
+      <div class="arrow-row"><span>▲ 标准化状态数据流</span><span>▼ 结构化可执行指令</span><span>▲ 实时执行反馈</span></div>
+
+      <!-- L3 -->
+      <div class="layer">
+        <div class="layer-badge" style="background:#0D879E;"><div class="l-name">数据治理层</div><div class="l-en">DATA GOVERNANCE</div></div>
+        <div class="layer-cards">
+          <div class="card"><div class="card-title">统一语义模型映射</div><div class="card-desc">字段对齐 · 单位归一 · 标准物模型编码</div></div>
+          <div class="card"><div class="card-title">多模态时空对齐</div><div class="card-desc">毫秒级时间戳同步 · 空间坐标系统一</div></div>
+          <div class="card"><div class="card-title">质量校验与流式汇聚</div><div class="card-desc">缺失/异常检测 · 生命周期注册与管理</div></div>
+        </div>
+      </div>
+      <div class="arrow-row"><span>▲ 规范化元数据</span><span>▼ 服务总线调度</span><span>▲ 状态同步心跳</span></div>
+
+      <!-- L2 -->
+      <div class="layer">
+        <div class="layer-badge" style="background:#17663D;"><div class="l-name">抽象与协议适配层</div><div class="l-en">ADAPTATION BUS</div></div>
+        <div class="layer-cards">
+          <div class="card"><div class="card-title">协议自动识别与握手</div><div class="card-desc">MAVLink / ROS2 / MQTT / Modbus 适配</div></div>
+          <div class="card"><div class="card-title">分布式软总线与发现</div><div class="card-desc">即插即用注册 · 会话保活 · 断线重连</div></div>
+          <div class="card"><div class="card-title">统一设备抽象接口</div><div class="card-desc">屏蔽底层硬件差异 · 标准化能力描述符</div></div>
+        </div>
+      </div>
+      <div class="arrow-row"><span>▲ 多源感知原始流</span><span>▼ 底层控制报文</span><span>▲ 链路状态监控</span></div>
+
+      <!-- L1 -->
+      <div class="layer">
+        <div class="layer-badge" style="background:#4A2B8A;"><div class="l-name">异构设备接入层</div><div class="l-en">EDGE DEVICES</div></div>
+        <div class="layer-cards">
+          <div class="card"><div class="card-title">工业巡检无人机群</div><div class="card-desc">ROS / MAVLink · 可见光 · 红外 · 激光点云</div></div>
+          <div class="card"><div class="card-title">四足/轮式巡检机器人</div><div class="card-desc">ROS2 / TCP · 地面精细作业 · 自主避障</div></div>
+          <div class="card"><div class="card-title">固定感知与便携终端</div><div class="card-desc">MQTT / IEC 61850 · 环境监测 · 边缘算力盒</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="side-rail">统一身份认证 · 安全通信 · 标准规范与质量体系</div>
+  </div>
+</div>
+</body>
+</html>

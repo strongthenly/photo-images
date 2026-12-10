@@ -1,0 +1,37 @@
+{
+  "id": "nsfc-roadmap",
+  "name": "NSFC Academic Technical Roadmap",
+  "description": "Low-saturation pastel academic palette optimized for NSFC / national grant technical roadmaps (研究对象 / 技术方案 / 预期成果).",
+  "canvas": {
+    "background": "#FFFFFF",
+    "default_width": 1600,
+    "default_height": 900,
+    "padding": 24
+  },
+  "typography": {
+    "font_family": "\"Microsoft YaHei\", \"PingFang SC\", \"Noto Sans SC\", \"Segoe UI\", Arial, sans-serif",
+    "math_family": "\"Times New Roman\", Georgia, serif",
+    "rail_title_px": 22,
+    "section_title_px": 18,
+    "card_title_px": 15,
+    "body_px": 13
+  },
+  "colors": {
+    "ink_primary": "#1A1A1A",
+    "ink_secondary": "#334155",
+    "border_outer": "#D9D9D9",
+    "rail_object_bg": "#F6C188",
+    "rail_object_border": "#E5A35F",
+    "rail_method_bg": "#89BED8",
+    "rail_method_border": "#6BA7C5",
+    "rail_outcome_bg": "#DCE89A",
+    "rail_outcome_border": "#BFD16A",
+    "accents": {
+      "terracotta": { "header": "#C85A28", "fill": "#F7C5A8", "tint": "#FDF2EC", "border": "#E09A72" },
+      "academic_blue": { "header": "#2B74B5", "fill": "#BDD8F2", "tint": "#EEF5FC", "border": "#7EB1DE" },
+      "amber_gold": { "header": "#C49A2C", "fill": "#FDE6A0", "tint": "#FDF8E6", "border": "#E2BE5B" },
+      "forest_green": { "header": "#528738", "fill": "#C9E0BA", "tint": "#EFF6EB", "border": "#88B470" },
+      "teal_cyan": { "header": "#2A8F9D", "fill": "#A8D7D1", "tint": "#EDF8F7", "border": "#6FB7B0" }
+    }
+  }
+}

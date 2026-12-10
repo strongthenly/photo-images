@@ -1,0 +1,309 @@
+{
+  "schema_version": "1.0.0",
+  "skill": "sci-diagram-pptx",
+  "counts": {
+    "styles": 4,
+    "patterns": 12,
+    "assets": 1,
+    "svg_components": 3
+  },
+  "styles": [
+    {
+      "id": "award-report-redblue",
+      "name": "Academic Award & Project Report Deck",
+      "description": "High-authority university/enterprise defense & science-award PPTX palette combining deep navy structure with crimson emphasis highlights.",
+      "path": "styles/award-report-redblue.json"
+    },
+    {
+      "id": "engineering-slate-blue",
+      "name": "Engineering Algorithm & Pipeline Slate Blue",
+      "description": "Crisp slate-blue technical palette extracted from engineering OCR/YOLO algorithm flowcharts, 3D point-cloud pipelines, and edge-cloud swimlanes.",
+      "path": "styles/engineering-slate-blue.json"
+    },
+    {
+      "id": "nsfc-roadmap",
+      "name": "NSFC Academic Technical Roadmap",
+      "description": "Low-saturation pastel academic palette optimized for NSFC / national grant technical roadmaps (研究对象 / 技术方案 / 预期成果).",
+      "path": "styles/nsfc-roadmap.json"
+    },
+    {
+      "id": "research-modern-multi",
+      "name": "Modern Multi-Layer Distributed Architecture",
+      "description": "Modern high-clarity multi-accent palette designed for OS/IoT distributed platforms, multi-agent task scheduling, and closed-loop decision architectures.",
+      "path": "styles/research-modern-multi.json"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "closed-loop-system",
+      "category": "architecture",
+      "title": "任务编排—数据融合—智能决策三链闭环架构图",
+      "topology": "closed-loop-cycle",
+      "style": "research-modern-multi",
+      "canvas": {
+        "width": 1600,
+        "height": 820
+      },
+      "best_for": [
+        "集群任务调度与多源数据融合决策闭环",
+        "任务链 + 数据链 + 反馈链协同架构",
+        "附带顶部/右侧核心 KPI 增益指标（效率↑ / 响应速度↑ / 自主性↑）"
+      ],
+      "blueprint": "patterns/architecture/closed-loop-system/blueprint.html",
+      "meta_path": "patterns/architecture/closed-loop-system/meta.yaml"
+    },
+    {
+      "id": "hw-sw-bridge",
+      "category": "architecture",
+      "title": "软硬件双域虚实交互桥接架构图",
+      "topology": "2col-bridge",
+      "style": "award-report-redblue",
+      "canvas": {
+        "width": 1600,
+        "height": 820
+      },
+      "best_for": [
+        "数字孪生/空天地一体/船岸协同/端边云软硬件双域架构图",
+        "左侧硬件感知执行 + 中央标准交互协议桥 + 右侧双软件平台",
+        "论文与汇报中的“总体技术体系”核心配图"
+      ],
+      "blueprint": "patterns/architecture/hw-sw-bridge/blueprint.html",
+      "meta_path": "patterns/architecture/hw-sw-bridge/meta.yaml"
+    },
+    {
+      "id": "layered-5tier-stack",
+      "category": "architecture",
+      "title": "五层分布式系统与数据底座总体架构图",
+      "topology": "5tier-horizontal-stack",
+      "style": "research-modern-multi",
+      "canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "best_for": [
+        "操作系统底座/物联网/分布式异构设备接入总体架构",
+        "自底向上（接入层→适配层→抽象层→治理层→标准底座/应用层）体系结构",
+        "课题研究内容与工程系统分层设计图"
+      ],
+      "blueprint": "patterns/architecture/layered-5tier-stack/blueprint.html",
+      "meta_path": "patterns/architecture/layered-5tier-stack/meta.yaml"
+    },
+    {
+      "id": "edge-cloud-swimlane",
+      "category": "flowchart",
+      "title": "计划—现场—边端—云端四泳道业务闭环流程图",
+      "topology": "4lane-swimlane",
+      "style": "engineering-slate-blue",
+      "canvas": {
+        "width": 1600,
+        "height": 820
+      },
+      "best_for": [
+        "端边云协同作业/数据采集/核查归档全业务流程",
+        "跨角色/跨节点（云端计划→现场采集→边端分析→云端复核与补采回流）泳道图",
+        "工程实施方案与运行机制框图"
+      ],
+      "blueprint": "patterns/flowchart/edge-cloud-swimlane/blueprint.html",
+      "meta_path": "patterns/flowchart/edge-cloud-swimlane/meta.yaml"
+    },
+    {
+      "id": "multi-algo-fusion",
+      "category": "flowchart",
+      "title": "多阶段检测—并行多算法融合—质量评估算法流程图",
+      "topology": "multi-branch-fusion",
+      "style": "engineering-slate-blue",
+      "canvas": {
+        "width": 1600,
+        "height": 860
+      },
+      "best_for": [
+        "目标检测 + 版式分割 + 多算法并行融合识别 + 后处理与人工复检闭环",
+        "工业视觉/OCR/缺陷识别工程算法总体流程图",
+        "含红色异常告警分支与质量评估回路"
+      ],
+      "blueprint": "patterns/flowchart/multi-algo-fusion/blueprint.html",
+      "meta_path": "patterns/flowchart/multi-algo-fusion/meta.yaml"
+    },
+    {
+      "id": "nsfc-3tier-framework",
+      "category": "roadmap",
+      "title": "NSFC 三段式技术路线与算法闭环框架",
+      "topology": "3tier-left-rail",
+      "style": "nsfc-roadmap",
+      "canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "best_for": [
+        "国自然/基金标书技术路线图",
+        "数据驱动+深度学习+强化学习闭环算法框架",
+        "论文总体方法论框图 (Overview Framework)"
+      ],
+      "blueprint": "patterns/roadmap/nsfc-3tier-framework/blueprint.html",
+      "meta_path": "patterns/roadmap/nsfc-3tier-framework/meta.yaml"
+    },
+    {
+      "id": "nsfc-4col-eval",
+      "category": "roadmap",
+      "title": "NSFC 四列纵向评测与平台建设路线图",
+      "topology": "4col-vertical-flow",
+      "style": "nsfc-roadmap",
+      "canvas": {
+        "width": 1600,
+        "height": 820
+      },
+      "best_for": [
+        "研究成果共享平台与多维度性能评测路线图",
+        "四个平行课题/四大核心指标体系纵向拆解",
+        "标书验证方案与闭环反馈评估图"
+      ],
+      "blueprint": "patterns/roadmap/nsfc-4col-eval/blueprint.html",
+      "meta_path": "patterns/roadmap/nsfc-4col-eval/meta.yaml"
+    },
+    {
+      "id": "benchmark-table",
+      "category": "slides",
+      "title": "报奖/汇报 PPT — 国内外技术先进性对标表格页",
+      "topology": "benchmark-matrix",
+      "style": "award-report-redblue",
+      "canvas": {
+        "width_in": 13.333,
+        "height_in": 7.5
+      },
+      "best_for": [
+        "国内外代表性成果/竞品与本项目关键指标对比",
+        "报奖材料、项目鉴定、基金中期/结题核心“先进性证明”页"
+      ],
+      "blueprint": "patterns/slides/benchmark-table/slide_spec.json",
+      "meta_path": "patterns/slides/benchmark-table/meta.yaml"
+    },
+    {
+      "id": "hub-spoke-5case",
+      "category": "slides",
+      "title": "报奖/汇报 PPT — 中心辐射型五大应用案例全景页",
+      "topology": "hub-spoke-5case",
+      "style": "award-report-redblue",
+      "canvas": {
+        "width_in": 13.333,
+        "height_in": 7.5
+      },
+      "best_for": [
+        "展示核心技术平台在 4~5 个典型场景/示范工程中的落地应用全景",
+        "中央椭圆核心主题 + 四周 5 张图文卡片，信息饱满而不杂乱"
+      ],
+      "blueprint": "patterns/slides/hub-spoke-5case/slide_spec.json",
+      "meta_path": "patterns/slides/hub-spoke-5case/meta.yaml"
+    },
+    {
+      "id": "innovation-2col-bridge",
+      "category": "slides",
+      "title": "报奖/汇报 PPT — 创新点双栏软硬桥接页",
+      "topology": "2col-bridge",
+      "style": "award-report-redblue",
+      "canvas": {
+        "width_in": 13.333,
+        "height_in": 7.5
+      },
+      "best_for": [
+        "技术创新点总体技术体系汇报页",
+        "左侧硬件栈 + 中央交互桥 + 右侧双软件模块 + 顶部红字摘要 + 底部红色加粗结论"
+      ],
+      "blueprint": "patterns/slides/innovation-2col-bridge/slide_spec.json",
+      "meta_path": "patterns/slides/innovation-2col-bridge/meta.yaml"
+    },
+    {
+      "id": "innovation-arch-platform",
+      "category": "slides",
+      "title": "报奖/汇报 PPT — 左分层架构 + 右操作平台展示页",
+      "topology": "arch-plus-platform",
+      "style": "award-report-redblue",
+      "canvas": {
+        "width_in": 13.333,
+        "height_in": 7.5
+      },
+      "best_for": [
+        "展示软件系统总体架构（左侧嵌入高清分层架构图）与可视化操作平台（右侧实景/界面卡片）",
+        "适合“自主研发首套系统/平台”类成果汇报页"
+      ],
+      "blueprint": "patterns/slides/innovation-arch-platform/slide_spec.json",
+      "meta_path": "patterns/slides/innovation-arch-platform/meta.yaml"
+    },
+    {
+      "id": "showcase-3card",
+      "category": "slides",
+      "title": "报奖/汇报 PPT — 三列实物/系统/数据集展示页",
+      "topology": "3card-showcase",
+      "style": "award-report-redblue",
+      "canvas": {
+        "width_in": 13.333,
+        "height_in": 7.5
+      },
+      "best_for": [
+        "展示“硬件装置 + 管理系统软件 + 多模态数据集/实验结果”三件套成果",
+        "视觉冲击力强，适合答辩与结题验收"
+      ],
+      "blueprint": "patterns/slides/showcase-3card/slide_spec.json",
+      "meta_path": "patterns/slides/showcase-3card/meta.yaml"
+    }
+  ],
+  "assets": [
+    {
+      "id": "drone-quadcopter-3d",
+      "path": "assets/images/drone-quadcopter-3d.png",
+      "type": "3d-hardware-render",
+      "background": "white",
+      "tags": [
+        "drone",
+        "uav",
+        "quadcopter",
+        "inspection",
+        "robotics",
+        "3d",
+        "无人机",
+        "巡检"
+      ],
+      "description": "High-resolution 3D render of an industrial quadcopter drone with gimbal camera on a clean white background. Suitable for embedded diagram nodes, pose estimation illustrations, and PPTX hardware cards."
+    }
+  ],
+  "svg_components": [
+    {
+      "id": "mlp-network",
+      "path": "components/mlp-network.svg",
+      "tags": [
+        "neural-network",
+        "mlp",
+        "deep-learning",
+        "layers",
+        "神经网络"
+      ],
+      "description": "Clean publication-grade 4-layer fully-connected neural network SVG block with input, hidden, and output nodes."
+    },
+    {
+      "id": "gru-cell",
+      "path": "components/gru-cell.svg",
+      "tags": [
+        "gru",
+        "rnn",
+        "gate",
+        "memory",
+        "forgetting",
+        "门控循环单元"
+      ],
+      "description": "Structured GRU / gated knowledge-accumulation cell SVG with reset gate r_t, update gate z_t, sigmoid, and tanh operations."
+    },
+    {
+      "id": "coord-3d",
+      "path": "components/coord-3d.svg",
+      "tags": [
+        "coordinate",
+        "3d",
+        "pose",
+        "point-cloud",
+        "transform",
+        "坐标系变换",
+        "空间定位"
+      ],
+      "description": "Dual 3D coordinate system transformation diagram (Body frame O_b-X_bY_bZ_b to World frame O_w-X_wY_wZ_w)."
+    }
+  ]
+}
